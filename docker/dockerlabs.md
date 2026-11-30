@@ -2,4 +2,4 @@
 
 - [Adminer](/docker/Adminer.md)
 - [Apache](/docker/apache.md)
-- [Libredb](/docker/Libredb%20studio.md)
+- [Libredb](/docker/Libredb.md)
