@@ -45,35 +45,35 @@ docker run -d \
 docker ps -a
 ```
 
-![3](3.png)
+
 
 останавливаем его, если запущен
 ```shell
 docker stop имя_контейнера
 ```
 
-![4](4.png)
+
 
 удаляем контейнер
 ```shell
 docker rm имя_контейнера
 ```
 
-![5](5.png)
+
 
 получаем имя образа
 ```shell
 docker images
 ```
 
-![6](6.png)
+
 
 и удаляем
 ```shell
 docker image rm ghcr.io/libredb/libredb-studio:latest
 ```
 
-![7](7.png)
+
 
 ### Полезные ссылки
 
