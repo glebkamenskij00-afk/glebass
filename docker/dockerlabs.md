@@ -13,3 +13,4 @@
 - [MySQL](/docker/Mysql.md)
 - [Тест скорости интернета Speedtest](/docker/Тест%20скорости%20интернета%20Speedtest.md)
 - [cAdvisor](/docker/cAdvisor.md)
+- [doom](/docker/doom.md)
