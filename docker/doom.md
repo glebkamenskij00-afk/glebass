@@ -15,27 +15,3 @@ docker run --rm -it --shm-size=512m -p 6901:6901 -e VNC_PW=password kasmweb/doom
 
 Логин: `kasm_user`
 Пароль: `password`
-
-
-![alt text](/docker/Nginx/12312313.png)
-
-### Способ 2
-
-Клонируем репозиторий (если еще не сделали этого)
-```shell
-cd ~
-git clone https://github.com/omarluq/doomcr.git
-cd doomcr
-```
-Собираем Docker-образ
-```shell
-docker build -t doomcr:latest .
-```
-
-Для запуска **Freedoom** лучше использовать большой терминал, а то ничего не будет видно. Запуск с Freedoom:
-```shell
-docker run --rm -it -e DOOM_WAD_SOURCE=freedoom doomcr:latest
-```
-Эта команда создаст локальный образ с именем doomcr и тегом latest.
-
-Чтобы выйти из игры достаточно выполнить **Ctrl+C**
