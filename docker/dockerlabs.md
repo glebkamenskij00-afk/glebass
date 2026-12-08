@@ -11,3 +11,4 @@
 - [node.js](/docker/node.md)
 - [olamma](/docker/ollama.md)
 - [MySQL](/)
+- [Тест скорости интернета Speedtest](/docker/Тест%20скорости%20интернета%20Speedtest.md)
