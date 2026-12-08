@@ -14,3 +14,4 @@
 - [Тест скорости интернета Speedtest](/docker/Тест%20скорости%20интернета%20Speedtest.md)
 - [cAdvisor](/docker/cAdvisor.md)
 - [doom](/docker/doom.md)
+- [HTTP-сервер для раздачи файлов](/docker/HTTP-сервер%20для%20раздачи%20файлов.md)
