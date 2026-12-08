@@ -54,13 +54,13 @@ docker builder prune -a
 ```shell
 docker run -it --rm node:alpine node
 ```
-![alt text](image.png)
+![alt text](/docker/Nginx/Снимок%20экрана%202026-12-08%20134222.png)
 
 И запустить скрипт:
 ```shell
 console.log('Hello from Docker!');
 ```
-![alt text](image-1.png)
+![alt text](/docker/Nginx/Снимок%20экрана%202026-12-08%20134227.png)
 
 Для выхода из консоли:
 ```shell
@@ -71,4 +71,4 @@ exit
 docker run --rm node:alpine node -e "console.log('Hello')"
 ```
 
-![alt text](image-2.png)
+![alt text](/docker/Nginx/Снимок%20экрана%202026-12-08%20134830.png)
