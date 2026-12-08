@@ -9,3 +9,4 @@
 - [PostgreSQL](/docker/PostgreSQL.md)
 - [Jira](/docker/jira.md)
 - [node.js](/docker/node.md)
+- [olamma](/docker/ollama.md)
