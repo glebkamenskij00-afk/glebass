@@ -1,3 +1,4 @@
-FROM node:20-alpine
-FROM python:3.12-slim
+# Используем минимальный базовый образ Alpine Linux
 FROM alpine:latest
+# Команда, которая выполнится при запуске контейнера
+CMD ["echo", "Привет, Docker! 🐳"]
