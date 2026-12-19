@@ -47,7 +47,7 @@ docker build -t my-python-app .
 ```shell
 docker run --rm my-python-app
 ```
-![Скриншот из командной строки](/docker/docker%20file%20labs.md/Снимок%20экрана%202026-12-19%20161505.png)
+![Скриншот из командной строки]()
 > Флаг `--rm` автоматически удаляет контейнер после остановки
 
 Если всё прошло успешно, вы увидите вывод: `Hello from Python in Docker! 🐍`
