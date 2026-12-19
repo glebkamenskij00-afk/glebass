@@ -10,7 +10,7 @@
 ```shell
 mkdir -p hello-world && touch hello-world/Dockerfile && cd hello-world
 ```
-
+![скрин](/docker/dockers%20file%20labs.md/Снимок%20экрана%202026-12-19%20161145.png)
 Содержимое файла `Dockerfile`
 ```dockerfile
 # Используем минимальный базовый образ Alpine Linux
@@ -30,7 +30,7 @@ docker build -t hello-world .
 docker run --rm hello-world
 ```
 
-![Скриншот из командной строки](/docker/docker%20file%20labs.md/Снимок%20экрана%202026-12-19%20161232.png)
+![Скриншот из командной строки](/)
 
 **Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
 
